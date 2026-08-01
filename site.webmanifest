@@ -1,0 +1,16 @@
+{
+  "name": "MyNassauRealtor.com",
+  "short_name": "MyNassauRealtor",
+  "description": "Clear, no-pressure education for Nassau County homeowners deciding what to do with their home. Learn first. Talk when you're ready.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#012169",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="MyNassauRealtor.com — straight answers for Nassau County homeowners">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1730"/>
+      <stop offset="62%" stop-color="#012169"/>
+      <stop offset="100%" stop-color="#1B3C55"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g transform="translate(80 96)" fill="none" stroke="#B8CFEA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 44 40 10l40 34"/>
+    <path d="M12 42v34h56V42"/>
+  </g>
+
+  <text x="80" y="252" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#B8CFEA" letter-spacing="4">MYNASSAUREALTOR.COM</text>
+
+  <text x="80" y="360" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">Straight answers about</text>
+  <text x="80" y="444" font-family="Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">your home.</text>
+
+  <text x="80" y="516" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#DAE1E8">No pressure to sell it.</text>
+
+  <rect x="80" y="556" width="120" height="4" rx="2" fill="#1F69FF"/>
+  <text x="80" y="600" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#BECAD7">Richard Marin · Nassau County, New York</text>
+</svg>

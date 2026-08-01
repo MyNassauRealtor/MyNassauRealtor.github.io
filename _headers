@@ -1,0 +1,24 @@
+# Cloudflare Pages headers.
+# Copied verbatim into dist/ by the build. See docs/ARCHITECTURE.md § Deployment.
+
+/*
+  # Clickjacking, MIME sniffing, and referrer leakage.
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+  # CSP. 'unsafe-inline' on script-src is required by Google Tag Manager's
+  # documented install, and GTM injects further inline snippets at runtime.
+  # Tightening this to a nonce would require server-rendered nonces, which a
+  # static CDN site cannot provide. Revisit if GTM is ever removed.
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; frame-src https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'
+
+# Fingerprint-free asset names, so cache conservatively rather than forever.
+/assets/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# The form endpoint must never be cached.
+/api/*
+  Cache-Control: no-store

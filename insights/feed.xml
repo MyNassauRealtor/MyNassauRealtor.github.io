@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>MyNassauRealtor — Insights</title>
+    <link>https://mynassaurealtor.com/insights/</link>
+    <description>Clear, no-pressure education for Nassau County homeowners deciding what to do with their home. Learn first. Talk when you're ready.</description>
+    <language>en-us</language>
+    <item>
+      <title>Selling your home yourself in Nassau County</title>
+      <link>https://mynassaurealtor.com/insights/selling-your-home-yourself-in-nassau-county/</link>
+      <guid isPermaLink="true">https://mynassaurealtor.com/insights/selling-your-home-yourself-in-nassau-county/</guid>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 GMT</pubDate>
+      <description>An honest look at selling by owner — what it genuinely saves, what it actually costs in time and risk, and the four points where owner sales most often come apart.</description>
+    </item>
+    <item>
+      <title>What it means when your home came off the market</title>
+      <link>https://mynassaurealtor.com/insights/what-happens-when-your-home-does-not-sell/</link>
+      <guid isPermaLink="true">https://mynassaurealtor.com/insights/what-happens-when-your-home-does-not-sell/</guid>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 GMT</pubDate>
+      <description>A listing that ends without a sale is a marketing outcome, not a verdict on your house. Here is what actually happened and what your real choices are now.</description>
+    </item>
+    <item>
+      <title>What your Nassau County home is actually worth</title>
+      <link>https://mynassaurealtor.com/insights/what-your-home-is-actually-worth/</link>
+      <guid isPermaLink="true">https://mynassaurealtor.com/insights/what-your-home-is-actually-worth/</guid>
+      <pubDate>Sat, 01 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Where a real number comes from, why the online estimates keep missing, and how to tell a real valuation from a marketing tool.</description>
+    </item>
+  </channel>
+</rss>

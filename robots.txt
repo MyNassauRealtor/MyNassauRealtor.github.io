@@ -1,0 +1,6 @@
+# MyNassauRealtor.com
+User-agent: *
+Allow: /
+Disallow: /thank-you/
+
+Sitemap: https://mynassaurealtor.com/sitemap.xml

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MyNassauRealtor">
+  <rect width="64" height="64" rx="10" fill="#012169"/>
+  <path d="M12 34.5 32 17l20 17.5" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 33v15h28V33" fill="none" stroke="#B8CFEA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 48V39h8v9" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
