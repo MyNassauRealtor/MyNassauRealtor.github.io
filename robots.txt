@@ -1,6 +1,5 @@
-# MyNassauRealtor.com
+# MyNassauRealtor.com — PREVIEW BUILD, NOT FOR INDEXING
+# This deployment exists for review only. Content has not been reviewed by an
+# attorney or by brokerage compliance. Do not index any of it.
 User-agent: *
-Allow: /
-Disallow: /thank-you/
-
-Sitemap: https://mynassaurealtor.com/sitemap.xml
+Disallow: /
